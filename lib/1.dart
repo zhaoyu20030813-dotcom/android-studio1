@@ -1,7 +1,7 @@
 void main(){
-  // String lastName="ZHAO";
-  // String firstName="yu";
-  // print("name is $lastName $firstName");
+  String lastName="ZHAO";
+  String firstName="yu";
+  print("name is $lastName $firstName");
   int num1 = 10;
   double pi = 3.14;
   double num3 = pi * num1;
